@@ -29,9 +29,6 @@ A production-ready full-stack authentication system with secure JWT-based authen
 
 ## 📦 Installation & Setup  
 
-## 📦 Installation & Setup
-
-### 1. Clone the Repository
 ```bash
 git clone https://github.com/your-username/fullstack-auth-app.git
 cd fullstack-auth-app
