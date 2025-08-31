@@ -21,8 +21,7 @@ A production-ready full-stack authentication system with secure JWT-based authen
 - TailwindCSS (or ShadCN UI if applicable)  
 - Axios / Fetch for API calls  
 
-### Backend  
-- Node.js / Express  
+### Backend   
 - JWT for authentication  
 - Bcrypt for password hashing  
 - MongoDB / PostgreSQL (based on your setup)  
