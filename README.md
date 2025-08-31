@@ -29,19 +29,16 @@ A production-ready full-stack authentication system with secure JWT-based authen
 
 ## 📦 Installation & Setup  
 
-### 1. Clone the Repository  
+## 📦 Installation & Setup
+
+### 1. Clone the Repository
 ```bash
 git clone https://github.com/your-username/fullstack-auth-app.git
 cd fullstack-auth-app
 
-
-### 2. Install dependencies
-```bash
 cd client
 npm install
 
-### 3. Create and update the env file
-
-### 4. Run the app
-```bash
-npm run dev
+cd ../server
+npm install
+  
