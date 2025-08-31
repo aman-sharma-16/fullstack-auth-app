@@ -1,0 +1,13 @@
+#LogoAndProjectNameContainer {
+  position: relative;
+  height: inherit;
+  padding-left: 4px;
+}
+
+#topNavRightContainer {
+  height: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+

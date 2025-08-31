@@ -1,0 +1,11 @@
+.InputBox {
+  @apply relative md:h-16 h-11 md:w-[280px] w-[236px];
+}
+
+.inputLable {
+  @apply absolute top-[8px] md:top-0 text-black font-semibold duration-500 ease-in-out text-[14px] md:text-[1rem];
+}
+
+.inputTag {
+  @apply bg-transparent md:w-[264px] w-[200px] md:h-6 h-5 md:text-[17px] text-[15px] relative border-none outline-none text-black pl-1;
+}

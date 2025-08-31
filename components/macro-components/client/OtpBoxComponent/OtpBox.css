@@ -1,0 +1,34 @@
+.otpContainer {
+  @apply bg-white/30 shadow-xl relative h-[192px] w-[324px] rounded-xl p-3 md:w-[480px] md:h-64 md:rounded-2xl md:p-4 border border-gray-400 mx-auto backdrop-blur-[16px] z-[5] top-[20dvh];
+}
+
+.otpHeader {
+  @apply w-[295px] h-7 md:w-[450px] md:h-8 bg-[rgba(29,28,28,1)] text-white/90 rounded-md text-[0.7rem] md:text-[0.85rem] text-center pt-[6px] font-semibold;
+}
+
+.otpValueBox {
+  @apply flex w-[290px] h-[85px] md:w-[420px] md:h-[120px] relative justify-around items-center mx-auto;
+}
+
+.digit {
+  @apply relative w-11 md:w-14 aspect-square rounded-[10px] md:rounded-xl bg-white/50
+ flex justify-center items-center shadow-md;
+  /* box-shadow: 2px 2px 4px rgb(38, 38, 38),
+    2px 2px 4px rgba(255, 255, 255, 0.3) inset; */
+}
+
+.digit > input {
+  @apply w-11 h-[40px] text-2xl md:w-14 md:h-[52px] md:text-4xl rounded-3xl placeholder:text-center;
+  position: absolute;
+  inset: 0px;
+  background-color: transparent;
+  border: none;
+  margin-inline: auto;
+  text-align: center;
+  color: black;
+  border: none;
+  border: none;
+  outline: transparent;
+  font-weight: bold;
+}
+

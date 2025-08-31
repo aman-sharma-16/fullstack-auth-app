@@ -1,0 +1,39 @@
+# secret keys
+
+MONGODB_URL = ""
+# 96 - digit value (384-bits)
+JWT_AUTH_SECRET_KEY= ""
+# 96 - digit value (384-bits)
+JWT_AUTH_FORGOT_PASS_KEY = ""
+# 96 - digit value (384-bits)
+JWT_SESSION_SECRET_KEY= ""
+# 96 - digit value (384-bits)
+JWT_ADMIN_SECRET_KEY= ""
+# 96 - digit value (384-bits)
+JWT_REFRESH_SECRET_KEY = ""
+# 32 - digit value (256-bits)
+AES_256_GCM_KEY = ""    
+                                         
+
+# server constants
+
+JWT_AUTH_EXPIRY = ""              # always use time duration value for this value
+JWT_SESSION_EXPIRY = ""          # always use time duration value for this value
+JWT_ADMIN_SESSION_EXPIRY = ""    # always use time duration value for this value
+JWT_REFRESH_TOKEN_EXPIRY = ""    # always use time duration value for this value
+BCRYPT_SALT = ""                  # always use number for this value
+DOMAIN = ""
+ENCRYPTION_ALG = "aes-256-gcm"
+# when you change below value also change the value of apiMainRoute in constansts/fronendRoute file
+API_MAIN_ROUTE = "/api/v1"          
+
+# admin credentials
+
+ADMIN_PASS = ""
+ADMIN_TOKEN = ""
+
+# emial provider credentials
+
+# TODO : Change this credentials before actual use, as this are dummy values
+EMAIL_USER = ""
+EMAIL_PASS = ""
